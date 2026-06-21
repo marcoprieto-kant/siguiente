@@ -1,0 +1,31 @@
+# Siguiente
+
+PWA móvil para registrar series y episodios vistos. Importa carátulas, temporadas y episodios desde TVmaze o TMDB y guarda el progreso localmente en el dispositivo.
+
+## Probar en local
+
+Desde esta carpeta:
+
+```powershell
+python -m http.server 4173 --bind 127.0.0.1
+```
+
+Después abre `http://127.0.0.1:4173`.
+
+## Catálogo y TMDB opcional
+
+La búsqueda funciona directamente con TVmaze sin crear ninguna cuenta. TMDB puede conectarse de forma opcional para obtener contenido en español cuando esté disponible.
+
+1. Crea una cuenta en [TMDB](https://www.themoviedb.org/signup).
+2. Solicita una credencial en [Ajustes de API](https://www.themoviedb.org/settings/api).
+3. En la aplicación, abre **Ajustes**, pega preferentemente el token de lectura v4 y pulsa **Guardar**.
+
+La credencial se almacena en el dispositivo. No forma parte del código ni de las copias publicadas de la aplicación.
+
+## Instalar en iPhone
+
+La aplicación debe estar publicada mediante HTTPS. Abre su dirección en Safari, pulsa **Compartir** y selecciona **Añadir a pantalla de inicio**.
+
+## Datos
+
+La biblioteca y el progreso se guardan en el almacenamiento del navegador. Usa **Ajustes → Exportar copia de seguridad** antes de borrar datos de Safari o cambiar de dispositivo.
